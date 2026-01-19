@@ -1,0 +1,6 @@
+com\leadicon\ruleengine\model\Rule.class
+com\leadicon\ruleengine\RuleEngineApplication.class
+com\leadicon\ruleengine\service\RuleService.class
+com\leadicon\ruleengine\controller\RuleController.class
+com\leadicon\ruleengine\model\Transaction.class
+com\leadicon\ruleengine\storage\RuleStorage.class
